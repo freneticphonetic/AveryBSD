@@ -2,6 +2,8 @@
 
 # AveryBSD
 
+![AveryBSD — Personal computing, with wings](assets/averybsd-banner.png)
+
 ### Personal computing, with wings.
 
 *Rooted in FreeBSD. Designed for the individual.*
